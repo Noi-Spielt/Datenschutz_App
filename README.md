@@ -10,7 +10,7 @@ Es erfolgt **keine Übertragung** an Server, Dritte oder externe Dienste.
 ## Kontakt
 Bei Fragen zum Datenschutz können Sie uns jederzeit kontaktieren:
 
-**E-Mail:** support@periodenring.app
+**E-Mail:** perioden-tracking-ring-support@freenet.de
 
 ---
 *Stand: September 2025*
